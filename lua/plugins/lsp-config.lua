@@ -12,7 +12,8 @@ return {
     opts = {
       auto_install = true,
       -- Ensure pyright is downloaded and tracked by Mason
-      ensure_installed = { "ts_ls", "html", "lua_ls", "pyright" },_
+      ensure_installed = { "ts_ls", "html", "lua_ls", "pyright" },
+      _
     },
   },
   {
@@ -32,6 +33,11 @@ return {
       vim.lsp.config("lua_ls", {
         capabilities = capabilities,
       })
+
+      vim.lsp.config("eslint", {
+        capabilities = capabilities,
+      })
+
 
       -- 1. Configure Pyright settings and capabilities
       vim.lsp.config("pyright", {
@@ -58,4 +64,3 @@ return {
     end,
   },
 }
-
